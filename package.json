@@ -1,0 +1,31 @@
+{
+  "name": "@thompson-axiomata/branching-3d-starter",
+  "version": "0.1.0",
+  "description": "Generate a branching shape and step through its generations in Three.js",
+  "keywords": [
+    "threejs",
+    "webgl",
+    "branching",
+    "procedural-generation",
+    "3d",
+    "visualization"
+  ],
+  "author": "Brent Alexander Thompson, Thompson Axiomata LLC (https://thompsonaxiomata.com)",
+  "license": "MIT",
+  "repository": "github:thompson-axiomata/branching-3d-starter",
+  "type": "module",
+  "exports": {
+    ".": "./src/view.js",
+    "./branch": "./src/branch.js"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.0"
+  }
+}
